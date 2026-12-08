@@ -73,7 +73,7 @@ This dashboard helps stakeholders understand Airbnb's market performance by anal
 
 ## 📁 Screenshot
 
-[Dashboard Preview]
+[Dashboard Preview](https://github.com/hansinivishal/Airbnb_Dashboard/blob/main/Snapshot_of_the_dashboard.jpeg)
 
 
 
